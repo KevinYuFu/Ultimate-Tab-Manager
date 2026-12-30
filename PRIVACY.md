@@ -8,8 +8,9 @@ are no accounts, analytics, ads, or tracking.
 ## What is stored
 
 Your stashed tabs (address, title, icon, time), bins, settings, and last 50
-changes for undo, which can include deleted tabs. Uninstalling removes
-everything.
+changes for undo, which can include deleted tabs. We use this only to show,
+organize, and reopen your tabs, and to remember your settings. Uninstalling
+removes everything.
 
 ## Network requests
 
