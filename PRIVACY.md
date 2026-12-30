@@ -7,48 +7,22 @@ are no accounts, analytics, ads, or tracking.
 
 ## What is stored
 
-Tangerine Tabs saves this in Chrome's local extension storage:
-
-- The tabs you stash: web address, title, icon, and the time you stashed them
-- Your bins
-- Your settings, such as theme and hotkeys
-- Your last 50 changes, so undo works. This can include tabs you deleted.
+Your stashed tabs (address, title, icon, time), bins, settings, and last 50
+changes for undo, which can include deleted tabs. Uninstalling removes
+everything.
 
 ## Network requests
 
-Tangerine Tabs has no server and does not send your data to us or anyone else.
-
-To show a stashed tab's icon, Chrome may load the image from the address the
-website gave for it. As with any image on the web, the server hosting it can see
-the request, including your IP address.
-
-When you reopen a tab, Chrome loads that website as usual.
-
-## Permissions
-
-- **`tabs`**: to read the address, title, and icon of the tabs you stash, and to
-  close and reopen them
-- **`storage`**: to save your tabs, bins, and settings on your device
+We have no server. Chrome may load a tab's icon from the web, so the site
+hosting it can see your IP address.
 
 ## Sharing
 
-We do not sell, share, or transfer your data.
-
-Tangerine Tabs' use of information received from Chrome APIs complies with the
+We never sell or share your data. Our use of information received from Chrome
+APIs complies with the
 [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/limited-use),
 including the Limited Use requirements.
 
-## Deleting your data
-
-You can delete stashed tabs and bins in the extension at any time. Uninstalling
-Tangerine Tabs removes everything it stored.
-
-## Changes
-
-If this policy changes, we will update this page and the date at the top. We
-will update it before releasing any feature that handles your data differently.
-
 ## Contact
 
-Questions? [Open an issue on GitHub](https://github.com/KevinYuFu/Ultimate-Tab-Manager/issues).
-Issues are public, so please leave out private information.
+[Open an issue on GitHub](https://github.com/KevinYuFu/Ultimate-Tab-Manager/issues).
